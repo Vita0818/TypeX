@@ -75,4 +75,6 @@ bash build.sh
 
 音频只送到 OpenRouter 的 [语音转写接口](https://openrouter.ai/docs/guides/overview/multimodal/audio)。润色时，原文及用户开启的可访问窗口文字发送到 OpenRouter 的文本接口。截图仅用于本地 Vision 识别。快照和录音不写入历史。历史包含原文、最终文字、应用名、时间、时长及上下文来源标记。应用无法读取已被目标程序隐藏或从未加载的文档内容。
 
-窗口读取使用 [KWWKComputerUseCore 只读部分的改编代码](https://github.com/EYHN/kwwk-computer-use-core/tree/5201e300ceb58f2aaf501b20477aff5a912efb9a)，其 [MIT 许可](../Assets/KWWK-LICENSE.txt) 随应用提供。窗口编号解析依赖 macOS 的非公开符号，可用性可能随系统变化。提供的版本为本地签名构建。重新编译或变更位置后，macOS 可能重新请求权限。
+窗口读取使用 [KWWKComputerUseCore 只读部分的改编代码](https://github.com/EYHN/kwwk-computer-use-core/tree/5201e300ceb58f2aaf501b20477aff5a912efb9a)，其 [MIT 许可](../Assets/KWWK-LICENSE.txt) 随应用提供。窗口编号解析依赖 macOS 的非公开符号，可用性可能随系统变化。
+
+`bash build.sh` 生成本地签名构建。1.0.3 发行版的应用和磁盘映像使用 Developer ID 签名。切换签名、重新编译或变更位置后，macOS 可能重新请求权限。

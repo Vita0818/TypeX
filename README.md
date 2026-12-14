@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="#开始使用"><strong>开始使用</strong></a>　·　<a href="#数据与权限">数据与权限</a>　·　<a href="docs/DEVELOPMENT.md">开发指南</a>
+  <a href="https://github.com/Vita0818/TypeX/releases/download/v1.0.3/TypeX-1.0.3-macOS-arm64.dmg"><strong>下载 Mac 版</strong></a> · <a href="#开始使用">安装与设置</a> · <a href="#数据与权限">数据与权限</a> · <a href="README.en.md">English</a>
 </p>
+
+**TypeX 是一款为 Mac 设计的 AI 语音输入工具。** 中文里夹着英文项目名、文件名或变量名，照常说就好。语音转文字后，TypeX 会参考当前窗口校对拼写，把润色好的句子填回光标处。
 
 ## 名字就在上一行，何必再拼？
 
 笔记里写着 `NovaZephyr-71`。再提到它，你大概只想念出名字，省得停下来交代「Z 要大写，71 前面有个短横线」。
-
-**TypeX 是一款原生 macOS 听写工具。** 它会参考当前窗口里的文字，帮你校对人名、项目名和代码标识符。
 
 > 转写原文　请把诺瓦泽夫71加入项目。<br>
 > 校对结果　请把 **NovaZephyr-71** 加入项目。
@@ -29,12 +29,21 @@
 </p>
 
 - **临时改口**，说「周三，哦不，周四见」，默认润色会整理成「周四见」。
-- **给 AI 提问**，说「这个函数为什么返回空值」，问题会写进输入框，等你发送。
+- **给 AI 编程助手口述需求**，说「这个函数为什么返回空值」，TypeX 会把问题写进输入框，等你发送。
 - **等结果时切了窗口**，TypeX 检测到窗口变化就会跳过这次粘贴。你可以从[历史记录](docs/media/History.png)复制结果，也能找回转写原文。
 
 ## 开始使用
 
-需要 **Apple Silicon Mac**、macOS 14 或更高版本、Swift 6 工具链，以及你自己的 **OpenRouter API 密钥**。转写和润色需要联网，模型调用可能产生费用。
+适用于 **Apple Silicon Mac（M 系列），macOS 14 及以上**。需要网络和你自己的 **OpenRouter API 密钥**，模型调用可能产生费用。应用界面为简体中文。
+
+1. [下载 TypeX 1.0.3 的 DMG](https://github.com/Vita0818/TypeX/releases/download/v1.0.3/TypeX-1.0.3-macOS-arm64.dmg)，打开后把 TypeX 拖入「应用程序」。[版本说明与校验文件](https://github.com/Vita0818/TypeX/releases/tag/v1.0.3)
+2. 从「应用程序」打开 TypeX，在「模型与润色」中填入 OpenRouter 密钥，点「保存」。语音转写和文本润色可以分别指定模型，润色提示词也可以自行修改。
+3. 在「听写」页允许使用麦克风和辅助功能。点击麦克风可以试录，试录时不会读取其他窗口。要体验上下文纠错，请在目标应用里用快捷键听写。
+
+**试一次中英文混合听写。** 新建一条备忘录，第一行写下 `项目代号 NovaZephyr-71`。另起一行，按 <kbd>⌘</kbd> <kbd>.</kbd> 说「请把诺瓦泽夫七十一加入项目」，再按一次结束。去「历史记录」点「查看转写原文」，对比前后变化。
+
+<details>
+<summary>从源码构建（Swift 6）</summary>
 
 在终端运行以下命令，从源码构建本地签名的应用。
 
@@ -47,9 +56,7 @@ open -R "$(cat .build/latest.txt)"
 
 最后一条命令会在 Finder 里选中 `TypeX.app`。把它拖到「应用程序」后打开。
 
-1. 在「模型与润色」中填入 OpenRouter 密钥，点「保存」。这里也能分别更换转写和润色模型，自定义润色提示词。
-2. 在「听写」页允许使用麦克风和辅助功能。点击麦克风可以试录，试录时不会读取其他窗口。
-3. 新建一条备忘录，第一行写下 `项目代号 NovaZephyr-71`。另起一行，按 <kbd>⌘</kbd> <kbd>.</kbd> 听写上面的项目名例句。再按一次结束，去「历史记录」点「查看转写原文」，对比前后变化。
+</details>
 
 <details>
 <summary>查看听写界面</summary>
@@ -60,6 +67,12 @@ open -R "$(cat .build/latest.txt)"
 </picture>
 
 </details>
+
+## 中英混说和 AI 编程
+
+在 macOS 上写代码时，光标附近可能已经有 `fetchUserByID`。想给 Codex 或 Claude Code 口述一段提示词，可以在同一窗口里问「帮我检查一下 fetch user by ID 为什么返回空值」。如果编辑器向辅助功能提供了函数名，TypeX 就能参考它的大小写。写好后，你可以先检查再发送。
+
+「偏好设置 → 口述语言」默认使用「自动 · 中英混说」。如果某次没识别对，先在历史记录里对照原文和结果。部分应用只提供界面上的按钮和标题，TypeX 也可能读不到文档正文。
 
 ## 数据与权限
 
@@ -74,6 +87,6 @@ open -R "$(cat .build/latest.txt)"
 
 ## 开发与致谢
 
-TypeX 使用 Swift 和 SwiftUI 构建，运行时只依赖系统框架与 SQLite。详见[开发指南](docs/DEVELOPMENT.md)，包括构建与测试、刘海动效、代码结构和数据存储。
+TypeX 是原生 macOS 应用，使用 Swift 和 SwiftUI 构建，运行时只依赖系统框架与 SQLite。详见[开发指南](docs/DEVELOPMENT.md)，包括构建与测试、刘海动效、代码结构和数据存储。
 
 窗口文字读取改编自 [KWWKComputerUseCore](https://github.com/EYHN/kwwk-computer-use-core/tree/5201e300ceb58f2aaf501b20477aff5a912efb9a) 的只读组件，相关 [MIT 许可](Assets/KWWK-LICENSE.txt) 随仓库提供。
