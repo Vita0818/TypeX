@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-51.69230769 -51.69230769 1127.38461538 1127.38461538" width="1024" height="1024" role="img" aria-labelledby="title description">
+  <title id="title">浅绿液态玻璃录音声纹 macOS 应用图标</title>
+  <desc id="description">白色圆角玻璃底板上，五条浅绿色声纹呈现晶莹通透的液态玻璃质感，带有流动的弧形反光、柔和的折射边缘与底部聚光。第三条最长，第五条第二长。</desc>
+
+  <defs>
+    <style>
+      .outline {
+        fill: none;
+        stroke-linejoin: round;
+      }
+      .glint {
+        fill: none;
+        stroke: #FFFFFF;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+
+    <!-- Reusable icon geometry -->
+    <rect id="iconBase" x="54" y="54" width="916" height="916" rx="208"/>
+
+    <g id="waveform">
+      <rect id="bar1" x="194" y="396" width="84" height="232" rx="42"/>
+      <rect id="bar2" x="332" y="330" width="84" height="364" rx="42"/>
+      <rect id="bar3" x="470" y="232" width="84" height="560" rx="42"/>
+      <rect id="bar4" x="608" y="408" width="84" height="208" rx="42"/>
+      <rect id="bar5" x="746" y="280" width="84" height="464" rx="42"/>
+    </g>
+
+    <clipPath id="iconClip">
+      <use xlink:href="#iconBase"/>
+    </clipPath>
+
+    <clipPath id="waveClip">
+      <use xlink:href="#bar1"/>
+      <use xlink:href="#bar2"/>
+      <use xlink:href="#bar3"/>
+      <use xlink:href="#bar4"/>
+      <use xlink:href="#bar5"/>
+    </clipPath>
+
+    <!-- Flowing reflection shared by the glass surfaces -->
+    <path id="liquidSweep" d="M-32-32H1056V208C849 234 721 540 512 486S205 638-32 674Z"/>
+
+    <!-- Soft optical diffusion -->
+    <filter id="ambientBlur" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="19"/>
+    </filter>
+
+    <filter id="frostBlur" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+
+    <filter id="edgeBlur" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+
+    <filter id="polishBlur" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.8"/>
+    </filter>
+
+    <!-- Frosted white glass foundation -->
+    <linearGradient id="bgGrad" x1="0.18" y1="0" x2="0.72" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="44%" stop-color="#FCFEFD"/>
+      <stop offset="78%" stop-color="#F5FAF8"/>
+      <stop offset="100%" stop-color="#EDF5F2"/>
+    </linearGradient>
+
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#52EFA7" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#62EDB0" stop-opacity="0.12"/>
+      <stop offset="78%" stop-color="#75EBC0" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#75EBC0" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="topLight" cx="38%" cy="5%" r="76%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="plateDepth" x1="0.18" y1="0" x2="0.72" y2="1">
+      <stop offset="0%" stop-color="#91BFB5" stop-opacity="0.20"/>
+      <stop offset="38%" stop-color="#A9D5C8" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#9DC9BC" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#729A92" stop-opacity="0.31"/>
+    </linearGradient>
+
+    <linearGradient id="plateRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="23%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="43%" stop-color="#F1FFFA" stop-opacity="0.18"/>
+      <stop offset="56%" stop-color="#E9FFF8" stop-opacity="0.08"/>
+      <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <!-- Translucent mint-green liquid glass -->
+    <linearGradient id="waveGrad" gradientUnits="userSpaceOnUse" x1="230" y1="230" x2="800" y2="790">
+      <stop offset="0%" stop-color="#65F5AD" stop-opacity="0.88"/>
+      <stop offset="32%" stop-color="#32E58C" stop-opacity="0.88"/>
+      <stop offset="68%" stop-color="#16CD76" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#08AE62" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <!-- Cylindrical refraction through each glass bar -->
+    <linearGradient id="lensGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#007D54" stop-opacity="0.44"/>
+      <stop offset="4.5%" stop-color="#008B5E" stop-opacity="0.21"/>
+      <stop offset="9.5%" stop-color="#D8FFF0" stop-opacity="0.50"/>
+      <stop offset="17%" stop-color="#F6FFFC" stop-opacity="0.24"/>
+      <stop offset="34%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="51%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="68%" stop-color="#009B60" stop-opacity="0.035"/>
+      <stop offset="81%" stop-color="#008E57" stop-opacity="0.13"/>
+      <stop offset="90%" stop-color="#007E53" stop-opacity="0.25"/>
+      <stop offset="95.5%" stop-color="#A2FFDD" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#007956" stop-opacity="0.44"/>
+    </linearGradient>
+
+    <linearGradient id="volumeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5FFF3" stop-opacity="0.54"/>
+      <stop offset="13%" stop-color="#F0FFF8" stop-opacity="0.17"/>
+      <stop offset="34%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="63%" stop-color="#70FFC0" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#78FFB7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#29DE8A" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Broad, curved liquid reflection -->
+    <linearGradient id="fluidSheen" gradientUnits="userSpaceOnUse" x1="468" y1="328" x2="528" y2="520">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="36%" stop-color="#FFFFFF" stop-opacity="0.035"/>
+      <stop offset="68%" stop-color="#F8FFFC" stop-opacity="0.14"/>
+      <stop offset="88%" stop-color="#EFFFF8" stop-opacity="0.23"/>
+      <stop offset="100%" stop-color="#F8FFFC" stop-opacity="0.30"/>
+    </linearGradient>
+
+    <filter id="diffuseSheen" x="-15%" y="-25%" width="130%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="31"/>
+    </filter>
+
+    <!-- Glass perimeter and specular reflections -->
+    <linearGradient id="rimGrad" x1="0.28" y1="0" x2="0.72" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="22%" stop-color="#F2FFFA" stop-opacity="0.70"/>
+      <stop offset="47%" stop-color="#CBFFEB" stop-opacity="0.20"/>
+      <stop offset="58%" stop-color="#D1FFF3" stop-opacity="0.13"/>
+      <stop offset="82%" stop-color="#E0FFF1" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="glassContour" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0%" stop-color="#20BC80" stop-opacity="0.43"/>
+      <stop offset="48%" stop-color="#119B64" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#008D59" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <linearGradient id="capReflection" gradientUnits="userSpaceOnUse" x1="0" y1="7" x2="0" y2="137">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="14%" stop-color="#FFFFFF" stop-opacity="0.73"/>
+      <stop offset="39%" stop-color="#EDFFF9" stop-opacity="0.32"/>
+      <stop offset="72%" stop-color="#DFFFF5" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#DFFFF5" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="causticGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5FFD8" stop-opacity="0.69"/>
+      <stop offset="35%" stop-color="#AAFFCC" stop-opacity="0.51"/>
+      <stop offset="68%" stop-color="#62FFB7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38F7AE" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="causticReflection" gradientUnits="userSpaceOnUse" x1="-6" y1="-7" x2="7" y2="-101">
+      <stop offset="0%" stop-color="#F9FFF2" stop-opacity="0.93"/>
+      <stop offset="22%" stop-color="#E3FFF1" stop-opacity="0.71"/>
+      <stop offset="49%" stop-color="#B8FFEA" stop-opacity="0.33"/>
+      <stop offset="78%" stop-color="#A2FFDE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#A2FFDE" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Curved highlight following the upper meniscus -->
+    <g id="liquidCap">
+      <path d="M-33 139L-34 45C-34 23-19 8 0 8C9 8 17 12 22 18C15 15 9 15 2 16C-16 18-27 31-28.5 51L-31 139Z"
+            fill="url(#capReflection)" filter="url(#polishBlur)"/>
+      <path d="M-29 24C-22 13-10 8.2 2 8.8"
+            class="glint" stroke-width="2.5" opacity="0.94"/>
+    </g>
+
+    <!-- Refracted light concentrated at the lower meniscus -->
+    <g id="liquidFoot">
+      <ellipse cx="4" cy="-19" rx="47" ry="59" fill="url(#causticGlow)"/>
+      <path d="M-28-22C-10-10 13-17 24-36C30-48 31-67 34-110L34-43C34-23 19-8 0-8C-12-8-22-13-28-22Z"
+            fill="url(#causticReflection)" filter="url(#polishBlur)"/>
+      <path d="M3-8.2C19-9.5 32-22 33.7-38"
+            class="glint" stroke-width="2.4" opacity="0.83"/>
+    </g>
+  </defs>
+
+  <!-- Floating glass tile -->
+  <g id="iconFoundation">
+    <use xlink:href="#iconBase" fill="#173F30" opacity="0.15"
+         transform="translate(0 17)" filter="url(#ambientBlur)"/>
+    <use xlink:href="#iconBase" fill="#183B30" opacity="0.075"
+         transform="translate(0 5)" filter="url(#edgeBlur)"/>
+
+    <use xlink:href="#iconBase" fill="url(#bgGrad)"/>
+
+    <g clip-path="url(#iconClip)">
+      <rect x="54" y="54" width="916" height="916" fill="url(#topLight)"/>
+      <ellipse cx="512" cy="548" rx="389" ry="319" fill="url(#glowGrad)"/>
+
+      <!-- Diffuse the plate reflection without a line between the capsules. -->
+      <use xlink:href="#liquidSweep" transform="translate(0 23)"
+           fill="url(#fluidSheen)" filter="url(#diffuseSheen)" opacity="0.72"/>
+
+      <!-- Soft optical depth within the outer glass edge -->
+      <use xlink:href="#iconBase" class="outline"
+           stroke="url(#plateDepth)" stroke-width="34" filter="url(#frostBlur)"/>
+
+      <rect x="60" y="60" width="904" height="904" rx="202"
+            class="outline" stroke="url(#plateRim)" stroke-width="8"/>
+      <rect x="68" y="68" width="888" height="888" rx="194"
+            class="outline" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5"/>
+    </g>
+
+    <use xlink:href="#iconBase" class="outline"
+         stroke="#285B47" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+
+  <!-- Soft green light transmitted onto the white foundation -->
+  <g id="waveShadows">
+    <use xlink:href="#waveform" fill="#21D884" opacity="0.23"
+         transform="translate(0 14)" filter="url(#ambientBlur)"/>
+    <use xlink:href="#waveform" fill="#098657" opacity="0.14"
+         transform="translate(1 5)" filter="url(#edgeBlur)"/>
+  </g>
+
+  <!-- Five liquid-glass waveform bars -->
+  <g id="liquidWaveform">
+    <use xlink:href="#waveform" fill="url(#waveGrad)"/>
+
+    <g clip-path="url(#waveClip)">
+      <!-- Translucent volume and internal edge refraction -->
+      <use xlink:href="#waveform" fill="url(#volumeGrad)"/>
+      <use xlink:href="#waveform" class="outline"
+           stroke="#007F56" stroke-opacity="0.28" stroke-width="17"
+           filter="url(#edgeBlur)"/>
+      <use xlink:href="#waveform" fill="url(#lensGrad)"/>
+
+      <!-- Retain the upper glass volume without a hard dividing stroke. -->
+      <use xlink:href="#liquidSweep" fill="url(#fluidSheen)" filter="url(#diffuseSheen)"/>
+
+      <!-- Rounded upper glass highlights -->
+      <g id="upperReflections">
+        <use xlink:href="#liquidCap" transform="translate(236 396)"/>
+        <use xlink:href="#liquidCap" transform="translate(374 330)"/>
+        <use xlink:href="#liquidCap" transform="translate(512 232)"/>
+        <use xlink:href="#liquidCap" transform="translate(650 408)"/>
+        <use xlink:href="#liquidCap" transform="translate(788 280)"/>
+      </g>
+
+      <!-- Luminous caustics at the bottom of each capsule -->
+      <g id="lowerReflections">
+        <use xlink:href="#liquidFoot" transform="translate(236 628)"/>
+        <use xlink:href="#liquidFoot" transform="translate(374 694)"/>
+        <use xlink:href="#liquidFoot" transform="translate(512 792)"/>
+        <use xlink:href="#liquidFoot" transform="translate(650 616)"/>
+        <use xlink:href="#liquidFoot" transform="translate(788 744)"/>
+      </g>
+
+      <!-- Bright inner glass rim -->
+      <use xlink:href="#waveform" class="outline"
+           stroke="url(#rimGrad)" stroke-width="7"/>
+    </g>
+
+    <!-- Fine optical contour -->
+    <use xlink:href="#waveform" class="outline"
+         stroke="url(#glassContour)" stroke-width="1.5"/>
+  </g>
+</svg>
